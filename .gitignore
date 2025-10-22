@@ -1,0 +1,14 @@
+*.pyc
+.obo_cache
+htmlcov/
+dist/
+build/
+.cache
+*egg-info
+.coverage
+*sublime*
+.vscode
+.pytest_cache
+.ipynb_checkpoints
+*.ipynb
+__pycache__
