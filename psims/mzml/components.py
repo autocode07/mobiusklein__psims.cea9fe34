@@ -319,7 +319,8 @@ class Software(IDParameterContainer):
 
     @property
     def with_id(self):
-        return True
+        """TODO: Implement this function"""
+        return self.element.element(with_id=True)
 
 
 class ScanSettingsList(GenericCollection):
