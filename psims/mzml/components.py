@@ -91,7 +91,7 @@ class GenericCollection(ComponentBase):
             member.write(xml_file)
 
     def __len__(self):
-        return len(self.members)
+        return len(self.params)
 
     def __iter__(self):
         return iter(self.members)
