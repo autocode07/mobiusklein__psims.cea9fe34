@@ -125,9 +125,10 @@ class DocumentSection(ComponentDispatcher, XMLWriterMixin):
 
 class SpectrumListSection(DocumentSection):
     def __init__(self, writer, parent_context, section_args=None, **kwargs):
+        """TODO: Implement this function"""
         super(SpectrumListSection, self).__init__(
-            "spectrumList", writer, parent_context, section_args=section_args,
-            **kwargs)
+            "spectrumList", writer, parent_context,
+            section_args=section_args, **kwargs)
         self.section_args.setdefault("count", 0)
         data_processing_method = self.section_args.pop(
             "data_processing_method", None)
